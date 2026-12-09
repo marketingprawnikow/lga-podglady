@@ -108,7 +108,8 @@ section{padding:88px 0}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a.lnk{text-decoration:none;font-size:15px;color:var(--ink-soft);font-weight:500;white-space:nowrap}
 .nav a.lnk:hover{color:var(--ink)}
-.nav .tel{font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}
+.nav .tel{display:inline-flex;align-items:center;gap:7px;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}
+.nav .tel svg{width:16px;height:16px;flex:none;color:var(--gold-text)}
 .nav .btn{min-height:44px;padding:10px 18px;font-size:15px;white-space:nowrap}
 
 /* Hero */
@@ -142,6 +143,7 @@ section{padding:88px 0}
 /* Sekcja GAP */
 .split-highlight{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
 .split-cards{display:grid;gap:18px}
+.split-cards-head{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--ink);margin:0 0 2px}
 .case{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:24px 26px}
 .case .tag{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold-text)}
 .case h3{margin:6px 0 8px}
@@ -185,9 +187,11 @@ section{padding:88px 0}
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
 .about img{border-radius:10px;background:#fff;border:1px solid var(--line)}
 .about p{color:var(--ink-soft)}
-.stats{display:flex;flex-wrap:wrap;gap:36px;margin:30px 0 6px;padding:24px 0 0;border-top:1px solid var(--line)}
-.stats div{min-width:130px}
-.stats b{display:block;font-family:var(--serif);font-size:38px;line-height:1.1;color:var(--ink)}
+.about a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
+.about a:hover{border-bottom-color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:30px 0 6px;padding:24px 0 0;border-top:1px solid var(--line)}
+.stats div{min-width:0}
+.stats b{display:block;font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--ink)}
 .stats span{font-size:14px;color:var(--muted)}
 .principle{margin-top:22px;padding-left:18px;border-left:4px solid var(--gold);font-family:var(--serif);font-size:20px;color:var(--ink);line-height:1.45}
 
@@ -212,6 +216,8 @@ section{padding:88px 0}
 .contact .me{display:flex;gap:16px;align-items:center;margin-top:28px}
 .contact .me img{width:72px;height:72px;object-fit:cover;object-position:top;border-radius:50%;border:2px solid var(--gold);background:#fff;flex:none}
 .contact .me a{color:var(--gold);font-weight:700;font-size:20px;text-decoration:none}
+.contact .me .mail-lnk{display:inline-block;margin-top:4px;font-size:15px;font-weight:500;color:#e8e4da;text-decoration:none;border-bottom:1px dotted rgba(242,207,85,.6)}
+.contact .me .mail-lnk:hover{color:var(--gold);border-bottom-color:var(--gold)}
 .contact .cross{margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:15px;color:#d8d3c7}
 .contact .cross a{color:var(--gold);font-weight:600;text-decoration:none}
 .contact .cross a:hover{text-decoration:underline}
@@ -261,6 +267,7 @@ footer a:hover{text-decoration:underline}
   .reviews,.reviews-google,.rulings{grid-template-columns:1fr}
   .review.big{grid-row:auto}
   .about img{max-width:320px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
   body{font-size:16px}
@@ -297,11 +304,11 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <a class="logo" href="#" aria-label="Kancelaria Radcy Prawnego Tomasz Jaworski"><img src="img/logo-jaworski.webp" alt="Jaworski. Kancelaria Radcy Prawnego" width="345" height="120"></a>
     <nav class="nav" aria-label="Menu">
-      <a class="lnk" href="#jak-pomagam">Jak pomagam</a>
+      <a class="lnk" href="#jak-pomagam">Komu pomagam</a>
       <a class="lnk" href="#przyklady">Opinie i wyroki</a>
-      <a class="lnk" href="#gap">Sprawy GAP</a>
+      <a class="lnk" href="#jak-dzialam">Jak działam</a>
       <a class="lnk" href="#o-mnie">O mnie</a>
-      <a class="tel" href="tel:+48660706587">660 706 587</a>
+      <a class="tel" href="tel:+48660706587"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>660 706 587</a>
       <a class="btn btn-main" href="#kontakt">Wyceń sprawę</a>
     </nav>
   </div>
@@ -314,7 +321,7 @@ footer a:hover{text-decoration:underline}
     <div class="hero-txt">
       <div class="eyebrow">Odszkodowania komunikacyjne · Cała Polska</div>
       <h1 id="h1">Ubezpieczyciel <span class="accent">odmówił albo zaniżył</span> odszkodowanie po kolizji lub wypadku?</h1>
-      <p class="lead">Prowadzę spory z ubezpieczycielami o szkody na samochodach: z OC sprawcy, z AC, po kradzieży, szkodzie całkowitej i z polisy GAP. Opisz sprawę, a odezwę się z wyceną.</p>
+      <p class="lead">Prowadzę spory z ubezpieczycielami o szkody na samochodach (OC sprawcy, AC, kradzież, szkoda całkowita, GAP) i pomagam moim klientom uzyskać wyższe odszkodowania, zgodne z rzeczywistą wartością szkody. Opisz sprawę, a odezwę się z wyceną.</p>
       <div class="ctas">
         <a class="btn btn-main" href="#kontakt">Wyceń sprawę</a>
         <a class="btn btn-line" href="tel:+48660706587"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>660 706 587</a>
@@ -407,25 +414,25 @@ footer a:hover{text-decoration:underline}
       <div class="ruling">
         <div class="court">SO w Gdańsku, XII Wydział Gospodarczy · 17 listopada 2026 r. · sygn. XII Ga 591/26</div>
         <h4>Apelacja TUW oddalona - wyrok utrzymany</h4>
-        <p>Sąd II instancji oddalił apelację Towarzystwa Ubezpieczeń Wzajemnych „TUW” od wyroku SR Gdańsk-Północ (IV GC 66/25) na korzyść mojego klienta i zasądził 1 800 zł kosztów apelacji.</p>
+        <p>Spór mojego klienta z ubezpieczycielem TUW o wypłatę należnego świadczenia. Zakład ubezpieczeń odwołał się od przegranego wyroku I instancji (SR Gdańsk-Północ, IV GC 66/25), ale sąd okręgowy oddalił jego apelację i zasądził 1 800 zł zwrotu kosztów.</p>
       </div>
       <div class="ruling">
         <div class="court">SR w Toruniu, V Wydział Gospodarczy · 24 lipca 2026 r. · sygn. V GC 256/26</div>
         <h4>12 730,68 zł zasądzone od PZU S.A.</h4>
-        <p>Sąd zasądził od Powszechnego Zakładu Ubezpieczeń S.A. na rzecz mojego klienta 12 730,68 zł z odsetkami ustawowymi za opóźnienie oraz 1 982,62 zł zwrotu kosztów postępowania.</p>
+        <p>Sprawa o zapłatę przeciwko PZU S.A. w sporze mojego klienta o należne odszkodowanie. Sąd zasądził 12 730,68 zł z odsetkami ustawowymi za opóźnienie oraz 1 982,62 zł zwrotu kosztów postępowania.</p>
       </div>
       <div class="ruling">
         <div class="court">SR w Toruniu, V Wydział Gospodarczy · 23 lutego 2026 r. · sygn. V GNc 368/26</div>
         <h4>Nakaz zapłaty: 21 271,68 zł przeciwko PZU S.A.</h4>
-        <p>Nakaz zapłaty w postępowaniu upominawczym na kwotę 21 271,68 zł z odsetkami ustawowymi oraz 3 481 zł tytułem zwrotu kosztów procesu.</p>
+        <p>Pozew mojego klienta przeciwko PZU S.A. o zapłatę należnej kwoty odszkodowania. Sąd wydał nakaz zapłaty na 21 271,68 zł z odsetkami ustawowymi oraz 3 481 zł tytułem zwrotu kosztów procesu.</p>
       </div>
       <div class="ruling">
         <div class="court">SR w Toruniu, X Wydział Cywilny · 25 maja 2026 r. · sygn. X Nc 1084/26</div>
         <h4>Nakaz zapłaty: 10 651,04 zł przeciwko TUiR „Warta” S.A.</h4>
-        <p>Nakaz zapłaty w postępowaniu upominawczym na kwotę 10 651,04 zł z odsetkami ustawowymi oraz 3 417 zł tytułem zwrotu kosztów procesu.</p>
+        <p>Pozew mojego klienta przeciwko TUiR „Warta” S.A. o zapłatę w sporze z ubezpieczycielem. Sąd wydał nakaz zapłaty na 10 651,04 zł z odsetkami ustawowymi oraz 3 417 zł tytułem zwrotu kosztów procesu.</p>
       </div>
     </div>
-    <p class="src">Skany ponad 40 orzeczeń (bez danych klientów): <a href="https://kancelariajaworski.eu/sprawy-naszych-klientow/" target="_blank" rel="noopener">Sprawy naszych klientów</a>. Wynik każdej sprawy zależy od dokumentów i okoliczności.</p>
+    <p class="src"><a href="https://kancelariajaworski.eu/sprawy-naszych-klientow/" target="_blank" rel="noopener">Zobacz pozostałe wyroki z moich spraw (ponad 40 skanów orzeczeń bez danych klientów) &rarr;</a>. Wynik każdej sprawy zależy od dokumentów i okoliczności.</p>
   </div>
 </section>
 
@@ -435,10 +442,10 @@ footer a:hover{text-decoration:underline}
       <div class="eyebrow">Ubezpieczenie GAP</div>
       <h2 id="h-gap">Odmowa albo zaniżenie wypłaty z polisy GAP</h2>
       <p>Po szkodzie całkowitej albo kradzieży auta ubezpieczenie GAP ma pokryć różnicę między wartością pojazdu a kwotą z AC, kredytu lub leasingu. W praktyce ubezpieczyciele często powołują się na wyłączenia w OWU albo sporne rozliczenie AC, żeby odmówić dopłaty lub ją obniżyć.</p>
-      <p>Spraw GAP jest mniej niż sporów z OC czy AC, ale dotyczą zazwyczaj wysokich kwot. Prowadzę je i publikuję o nich materiały - część klientów trafia do mnie właśnie po lekturze moich artykułów.</p>
       <div class="callout"><b>Jedna szkoda, dwa roszczenia.</b> Po szkodzie całkowitej lub kradzieży spór może dotyczyć jednocześnie wypłaty z AC oraz z polisy GAP. Przy analizie sprawdzam obie polisy, żeby roszczenia wzajemnie się nie blokowały.</div>
     </div>
     <div class="split-cards">
+      <div class="split-cards-head">Przykłady efektów moich klientów</div>
       <div class="case">
         <div class="tag">Sprawa GAP · 2026 · powyżej 50 000 zł</div>
         <h3>Wypłata uzyskana już na etapie odwołania</h3>
@@ -454,7 +461,7 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 
-<section class="bg-cream" aria-labelledby="h-steps">
+<section id="jak-dzialam" class="bg-cream" aria-labelledby="h-steps">
   <div class="wrap">
     <div class="eyebrow">Jak działam</div>
     <h2 id="h-steps">Od decyzji ubezpieczyciela do rozwiązania sporu</h2>
@@ -473,13 +480,14 @@ footer a:hover{text-decoration:underline}
     <div>
       <div class="eyebrow">O mnie</div>
       <h2 id="h-about">Tomasz Jaworski, radca prawny od spraw samochodowych</h2>
-      <p>Zajmuję się przede wszystkim sporami z ubezpieczycielami o odszkodowania komunikacyjne - z OC sprawcy, AC, po kradzieży i z polis GAP - a także sprawami dotyczącymi wad pojazdów. W sprawach odszkodowawczych współpracuję z niezależnymi rzeczoznawcami samochodowymi, bo spór z ubezpieczycielem często rozstrzyga się na kosztorysie i opinii biegłego.</p>
-      <p>Motoryzację znam nie tylko z akt - wyniosłem ją z rodzinnej firmy transportowej, a o prawie dla kierowców opowiadam na kanale „Prawnik w samochodzie”. Jestem radcą prawnym i członkiem Stowarzyszenia Prawników Rynku Motoryzacyjnego. Prowadzę kancelarię w Toruniu, mam oddział w Warszawie i reprezentuję klientów z całej Polski.</p>
+      <p>Prawo motoryzacyjne i spory z ubezpieczycielami to moja główna specjalizacja od wielu lat. Prowadzę sprawy o odszkodowania z OC sprawcy, AC, po kradzieży i z polis GAP, a także spory dotyczące wad pojazdów. Znam realia kosztorysów, warsztatów i zakładów ubezpieczeń oraz współpracuję z niezależnymi rzeczoznawcami samochodowymi, bo w tych sprawach decydują konkrety techniczne i opinie biegłych.</p>
+      <p>Motoryzację znam nie tylko z akt - wyniosłem ją z rodzinnej firmy transportowej, a o prawie dla kierowców opowiadam na kanale <a href="https://www.youtube.com/channel/UCl-S3te7fgWEaTH6fV2gGkQ" target="_blank" rel="noopener">YouTube</a> i na <a href="https://www.instagram.com/prawnik_w_samochodzie/" target="_blank" rel="noopener">Instagramie „Prawnik w samochodzie”</a>. Jestem radcą prawnym i członkiem Stowarzyszenia Prawników Rynku Motoryzacyjnego. Prowadzę kancelarię w Toruniu, mam oddział w Warszawie i reprezentuję klientów z całej Polski.</p>
       <p class="principle">Jeśli materiał dowodowy jest za słaby na sąd, powiem Ci to od razu i zaproponuję negocjacje zamiast drogiego procesu.</p>
       <div class="stats">
-        <div><b>10+</b><span>lat praktyki</span></div>
+        <div><b>10+ lat</b><span>specjalizacji w prawie motoryzacyjnym</span></div>
         <div><b>1300+</b><span>obsłużonych klientów</span></div>
         <div><b>3 mln zł</b><span>odzyskanych roszczeń dla klientów</span></div>
+        <div><b>1 nisza</b><span>tylko sprawy motoryzacyjne i spory o auta</span></div>
       </div>
     </div>
   </div>
@@ -536,7 +544,11 @@ footer a:hover{text-decoration:underline}
       </ul>
       <div class="me">
         <img src="img/tomasz-jaworski-garnitur.webp" alt="Radca prawny Tomasz Jaworski" width="72" height="72">
-        <div><span style="font-size:14px;color:#bdb6a6">Wolisz zadzwonić?</span><br><a href="tel:+48660706587">660 706 587</a></div>
+        <div>
+          <span style="font-size:14px;color:#bdb6a6">Wolisz zadzwonić lub napisać bezpośrednio?</span><br>
+          <a href="tel:+48660706587">660 706 587</a><br>
+          <a class="mail-lnk" href="mailto:jaworski@kancelariajaworski.eu">jaworski@kancelariajaworski.eu</a>
+        </div>
       </div>
       <div class="cross">
         Spór dotyczy wady ukrytej samochodu, rękojmi albo odstąpienia od umowy zakupu?<br>

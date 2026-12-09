@@ -108,7 +108,8 @@ section{padding:88px 0}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a.lnk{text-decoration:none;font-size:15px;color:var(--ink-soft);font-weight:500;white-space:nowrap}
 .nav a.lnk:hover{color:var(--ink)}
-.nav .tel{font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}
+.nav .tel{display:inline-flex;align-items:center;gap:7px;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}
+.nav .tel svg{width:16px;height:16px;flex:none;color:var(--gold-text)}
 .nav .btn{min-height:44px;padding:10px 18px;font-size:15px;white-space:nowrap}
 
 /* Hero */
@@ -188,9 +189,11 @@ section{padding:88px 0}
 .about-list{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:16px;color:var(--ink-soft)}
 .about-list li{padding-left:20px;position:relative}
 .about-list li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;background:var(--gold-deep);border-radius:50%}
-.stats{display:flex;flex-wrap:wrap;gap:36px;margin:30px 0 6px;padding:24px 0 0;border-top:1px solid var(--line)}
-.stats div{min-width:130px}
-.stats b{display:block;font-family:var(--serif);font-size:38px;line-height:1.1;color:var(--ink)}
+.about a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
+.about a:hover{border-bottom-color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:30px 0 6px;padding:24px 0 0;border-top:1px solid var(--line)}
+.stats div{min-width:0}
+.stats b{display:block;font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--ink)}
 .stats span{font-size:14px;color:var(--muted)}
 .principle{margin-top:22px;padding-left:18px;border-left:4px solid var(--gold);font-family:var(--serif);font-size:20px;color:var(--ink);line-height:1.45}
 
@@ -215,6 +218,8 @@ section{padding:88px 0}
 .contact .me{display:flex;gap:16px;align-items:center;margin-top:28px}
 .contact .me img{width:72px;height:72px;object-fit:cover;object-position:top;border-radius:50%;border:2px solid var(--gold);background:#fff;flex:none}
 .contact .me a{color:var(--gold);font-weight:700;font-size:20px;text-decoration:none}
+.contact .me .mail-lnk{display:inline-block;margin-top:4px;font-size:15px;font-weight:500;color:#e8e4da;text-decoration:none;border-bottom:1px dotted rgba(242,207,85,.6)}
+.contact .me .mail-lnk:hover{color:var(--gold);border-bottom-color:var(--gold)}
 .contact .cross{margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:15px;color:#d8d3c7}
 .contact .cross a{color:var(--gold);font-weight:600;text-decoration:none}
 .contact .cross a:hover{text-decoration:underline}
@@ -264,6 +269,7 @@ footer a:hover{text-decoration:underline}
   .reviews,.reviews-google,.rulings{grid-template-columns:1fr}
   .review.big{grid-row:auto}
   .about img{max-width:320px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
   body{font-size:16px}
@@ -300,11 +306,11 @@ footer a:hover{text-decoration:underline}
   <div class="wrap">
     <a class="logo" href="#" aria-label="Kancelaria Radcy Prawnego Tomasz Jaworski"><img src="img/logo-jaworski.webp" alt="Jaworski. Kancelaria Radcy Prawnego" width="345" height="120"></a>
     <nav class="nav" aria-label="Menu">
-      <a class="lnk" href="#jak-pomagam">Jak pomagam</a>
+      <a class="lnk" href="#jak-pomagam">Komu pomagam</a>
       <a class="lnk" href="#przyklady">Opinie i wyroki</a>
-      <a class="lnk" href="#prog">Sąd czy pismo</a>
+      <a class="lnk" href="#jak-dzialam">Jak działam</a>
       <a class="lnk" href="#o-mnie">O mnie</a>
-      <a class="tel" href="tel:+48660706587">660 706 587</a>
+      <a class="tel" href="tel:+48660706587"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>660 706 587</a>
       <a class="btn btn-main" href="#kontakt">Wyceń sprawę</a>
     </nav>
   </div>
@@ -418,20 +424,20 @@ footer a:hover{text-decoration:underline}
       <div class="ruling">
         <div class="court">SR w Lipnie, I Wydział Cywilny · 8 stycznia 2026 r. · sygn. I C 13/24</div>
         <h4>30 000 zł za zwrotem samochodu (Ford Focus)</h4>
-        <p>Sąd zasądził na rzecz mojego klienta 30 000 zł z odsetkami ustawowymi za jednoczesnym zwrotem samochodu oraz 6 450,50 zł zwrotu kosztów procesu.</p>
+        <p>Spór po odstąpieniu od umowy sprzedaży samochodu - mój klient domagał się zwrotu zapłaconej ceny. Sąd zasądził 30 000 zł z odsetkami za jednoczesnym zwrotem Forda Focusa oraz 6 450,50 zł zwrotu kosztów procesu.</p>
       </div>
       <div class="ruling">
         <div class="court">SR Poznań (V C 1673/23) i SO w Poznaniu (XV Ca 599/25) · 2025 r.</div>
         <h4>56 800 zł - wyrok utrzymany w II instancji</h4>
-        <p>Spór o zapłatę przeciwko przedsiębiorstwu: 56 800 zł (+ 1 559,31 zł) z odsetkami i 9 145 zł kosztów procesu. Sąd II instancji oddalił apelację pozwanego (+ 2 700 zł kosztów).</p>
+        <p>Spór sądowy mojego klienta o zapłatę przeciwko przedsiębiorstwu z udziałem biegłego sądowego. Zasądzono 56 800 zł (+ 1 559,31 zł) z odsetkami i 9 145 zł kosztów, a sąd okręgowy oddalił apelację pozwanego (+ 2 700 zł kosztów).</p>
       </div>
       <div class="ruling">
         <div class="court">SR w Łęczycy, I Wydział Cywilny · 25 listopada 2026 r. · sygn. I C 232/23</div>
         <h4>14 200 euro + 4 714 zł i koszty procesu</h4>
-        <p>Sąd zasądził na rzecz mojego klienta 14 200 euro, 349,50 euro oraz 4 714 zł z odsetkami ustawowymi oraz 20 918 zł tytułem zwrotu kosztów procesu.</p>
+        <p>Proces cywilny mojego klienta o zapłatę z rozliczeniem w euro i złotych. Sąd zasądził 14 200 euro, 349,50 euro oraz 4 714 zł z odsetkami ustawowymi oraz 20 918 zł tytułem zwrotu kosztów procesu.</p>
       </div>
     </div>
-    <p class="src">Skany ponad 40 orzeczeń (bez danych klientów): <a href="https://kancelariajaworski.eu/sprawy-naszych-klientow/" target="_blank" rel="noopener">Sprawy naszych klientów</a>. Wynik każdej sprawy zależy od jej okoliczności i materiału dowodowego.</p>
+    <p class="src"><a href="https://kancelariajaworski.eu/sprawy-naszych-klientow/" target="_blank" rel="noopener">Zobacz pozostałe wyroki z moich spraw (ponad 40 skanów orzeczeń bez danych klientów) &rarr;</a>. Wynik każdej sprawy zależy od jej okoliczności i materiału dowodowego.</p>
   </div>
 </section>
 
@@ -440,18 +446,18 @@ footer a:hover{text-decoration:underline}
     <div>
       <div class="eyebrow">Uczciwa ocena szans i kosztów</div>
       <h2 id="h-prog">Kiedy sprawa idzie do sądu, a kiedy wystarczy pismo</h2>
-      <p>Nie namawiam na procesy, w których koszty biegłych i postępowania mogłyby zjeść korzyść klienta. Po przejrzeniu dokumentów mówię wprost, czy warto iść do sądu, czy lepiej zamknąć temat mocnym pismem i ugodą.</p>
+      <p>Nie namawiam na procesy, w których koszty biegłych i postępowania mogłyby przewyższyć korzyść klienta. Po przejrzeniu dokumentów mówię wprost, czy warto iść do sądu, czy lepiej zamknąć temat mocnym pismem i ugodą.</p>
       <p>Dobrze napisane oświadczenie o odstąpieniu od umowy albo wezwanie do obniżenia ceny potrafi zamknąć sprawę na etapie przedsądowym - bez wielomiesięcznego procesu.</p>
-      <div class="callout"><b>Próg spraw sądowych: od 15 000 zł.</b> Mniejsze kwoty obsługuję przedsądowo (konsultacja + pismo), a do sądu idę co do zasady przy wartości sporu od 15 000 zł wzwyż.</div>
+      <div class="callout"><b>Próg spraw sądowych: od 15 000 zł wartości roszczenia.</b> Mniejsze kwoty obsługuję przedsądowo (konsultacja + pismo), a do sądu idę co do zasady przy wartości roszczenia od 15 000 zł wzwyż.</div>
     </div>
     <div class="split-cards">
       <div class="case">
         <div class="tag">Etap przedsądowy · bez progu kwotowego</div>
         <h3>Analiza i pismo do sprzedawcy</h3>
-        <p>Przy mniejszych wartościach sporu (np. naprawa za kilka lub kilkanaście tysięcy złotych) analizuję dokumenty i przygotowuję pismo: odstąpienie od umowy, obniżenie ceny albo odpowiedź na roszczenie kupującego.</p>
+        <p>Przy mniejszych wartościach sporu (np. naprawa za kilka tysięcy złotych) analizuję dokumenty i przygotowuję pismo: odstąpienie od umowy, obniżenie ceny albo odpowiedź na roszczenie kupującego.</p>
       </div>
       <div class="case">
-        <div class="tag">Proces sądowy · wartość sporu od 15 000 zł</div>
+        <div class="tag">Proces sądowy · wartość roszczenia od 15 000 zł</div>
         <h3>Pełna reprezentacja w sądzie w całej Polsce</h3>
         <p>Składam pozew albo odpowiedź na pozew, pilnuję zabezpieczenia dowodów, przygotowuję merytoryczne uwagi do opinii biegłych z techniki samochodowej i reprezentuję Cię aż do prawomocnego wyroku.</p>
       </div>
@@ -460,7 +466,7 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 
-<section class="bg-cream" aria-labelledby="h-steps">
+<section id="jak-dzialam" class="bg-cream" aria-labelledby="h-steps">
   <div class="wrap">
     <div class="eyebrow">Jak działam</div>
     <h2 id="h-steps">Od zgłoszenia do rozwiązania sporu</h2>
@@ -479,13 +485,14 @@ footer a:hover{text-decoration:underline}
     <div>
       <div class="eyebrow">O mnie</div>
       <h2 id="h-about">Tomasz Jaworski, radca prawny od spraw motoryzacyjnych</h2>
-      <p>Zajmuję się przede wszystkim sporami o wady ukryte samochodów, rękojmię, odstąpienia od umowy i obniżenie ceny - zarówno po stronie kupujących, jak i sprzedających oraz firm z flotą. W procesach współpracuję z niezależnymi rzeczoznawcami samochodowymi, bo w tych sprawach kluczowe są konkrety techniczne i opinie biegłych.</p>
-      <p>Motoryzację znam nie tylko z akt - wyniosłem ją z rodzinnej firmy transportowej, a o prawie dla kierowców opowiadam na kanale YouTube i Instagramie „Prawnik w samochodzie”. Jestem radcą prawnym i członkiem Stowarzyszenia Prawników Rynku Motoryzacyjnego. Prowadzę kancelarię w Toruniu, mam oddział w Warszawie i reprezentuję klientów z całej Polski.</p>
+      <p>Prawo motoryzacyjne to moja główna specjalizacja od wielu lat. Zajmuję się przede wszystkim sporami o wady ukryte samochodów, rękojmię, odstąpienia od umowy i obniżenie ceny - zarówno po stronie kupujących, jak i sprzedających oraz firm z flotą. Znam realia pracy dealerów, komisów, warsztatów i niezależnych rzeczoznawców, dzięki czemu szybciej wyłapuję technikalia i słabe punkty drugiej strony.</p>
+      <p>Motoryzację znam nie tylko z akt - wyniosłem ją z rodzinnej firmy transportowej, a o prawie dla kierowców opowiadam na kanale <a href="https://www.youtube.com/channel/UCl-S3te7fgWEaTH6fV2gGkQ" target="_blank" rel="noopener">YouTube</a> i na <a href="https://www.instagram.com/prawnik_w_samochodzie/" target="_blank" rel="noopener">Instagramie „Prawnik w samochodzie”</a>. Jestem radcą prawnym i członkiem Stowarzyszenia Prawników Rynku Motoryzacyjnego. Prowadzę kancelarię w Toruniu, mam oddział w Warszawie i reprezentuję klientów z całej Polski.</p>
       <p class="principle">Jeśli materiał dowodowy jest za słaby na sąd, powiem Ci to od razu i zaproponuję negocjacje zamiast drogiego procesu.</p>
       <div class="stats">
-        <div><b>10+</b><span>lat praktyki</span></div>
+        <div><b>10+ lat</b><span>specjalizacji w prawie motoryzacyjnym</span></div>
         <div><b>1300+</b><span>obsłużonych klientów</span></div>
         <div><b>3 mln zł</b><span>odzyskanych roszczeń dla klientów</span></div>
+        <div><b>1 nisza</b><span>tylko sprawy motoryzacyjne i spory o auta</span></div>
       </div>
     </div>
   </div>
@@ -542,7 +549,11 @@ footer a:hover{text-decoration:underline}
       </ul>
       <div class="me">
         <img src="img/tomasz-jaworski-garnitur.webp" alt="Radca prawny Tomasz Jaworski" width="72" height="72">
-        <div><span style="font-size:14px;color:#bdb6a6">Wolisz zadzwonić?</span><br><a href="tel:+48660706587">660 706 587</a></div>
+        <div>
+          <span style="font-size:14px;color:#bdb6a6">Wolisz zadzwonić lub napisać bezpośrednio?</span><br>
+          <a href="tel:+48660706587">660 706 587</a><br>
+          <a class="mail-lnk" href="mailto:jaworski@kancelariajaworski.eu">jaworski@kancelariajaworski.eu</a>
+        </div>
       </div>
       <div class="cross">
         Spór dotyczy odmowy albo zaniżenia odszkodowania z OC, AC lub GAP?<br>
