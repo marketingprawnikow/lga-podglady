@@ -6,7 +6,7 @@
 <title>Adwokat rozwody Poznań | Adwokat Joanna Jędrzejak</title>
 <meta name="description" content="Adwokat od spraw rozwodowych w Poznaniu i okolicach: rozwód bez orzekania o winie i sporny, alimenty, kontakty z dziećmi, podział majątku. Adwokat i mediator Joanna Jędrzejak, kancelaria od 2003 roku.">
 <meta name="robots" content="noindex, nofollow">
-<!-- v1 10.12.2026: pierwsza wersja na podstawie sesji strategicznej 09.12 (wzorzec A6 z SOP_LANDING_PAGE_LGA). Pierwsza porada PŁATNA - na stronie nie może pojawić się „bezpłatna konsultacja”. -->
+<!-- v2 10.12.2026: poprawki Rafała (CTA „Chcę porozmawiać o rozwodzie”, bez kosztu porady, telefon przy „Zadzwoń, jeśli”, bez dopisku o kobietach). v1 10.12.2026: pierwsza wersja na podstawie sesji strategicznej 09.12 (wzorzec A6 z SOP_LANDING_PAGE_LGA). Pierwsza porada PŁATNA - na stronie nie może pojawić się „bezpłatna konsultacja”. -->
 
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -46,12 +46,12 @@ if(GTM_ID.indexOf('XXXX')===-1){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'g
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Ile kosztuje prowadzenie sprawy rozwodowej?", "acceptedAnswer": {"@type": "Answer", "text": "Pierwsza porada jest płatna, a jej koszt może zostać zaliczony na poczet wynagrodzenia za prowadzenie sprawy. Wynagrodzenie ustalam indywidualnie po pierwszym spotkaniu. Do tego dochodzi opłata sądowa od pozwu."}},
+        {"@type": "Question", "name": "Ile kosztuje prowadzenie sprawy rozwodowej?", "acceptedAnswer": {"@type": "Answer", "text": "Wynagrodzenie ustalam indywidualnie po pierwszym spotkaniu. Zależy ono m.in. od tego, czy rozwód jest za porozumieniem, czy sporny, i czy obejmuje też podział majątku. Do tego dochodzi opłata sądowa od pozwu."}},
         {"@type": "Question", "name": "Jak wygląda prowadzenie sprawy rozwodowej od początku do końca?", "acceptedAnswer": {"@type": "Answer", "text": "Zaczynamy od pierwszej porady, na której omawiamy rozwód, dzieci, alimenty i majątek. Potem przygotowuję pozew albo odpowiedź na pozew, rozmawiam z drugą stroną lub jej pełnomocnikiem, przygotowuję Cię do rozprawy i reprezentuję w sądzie do prawomocnego wyroku."}},
         {"@type": "Question", "name": "Czy warto żądać orzekania o winie?", "acceptedAnswer": {"@type": "Answer", "text": "Orzeczenie o winie nie decyduje o podziale majątku, kontaktach z dziećmi ani alimentach na dzieci, a zwykle wydłuża sprawę. Na pierwszej poradzie omawiamy, co w Twojej sytuacji realnie by zmieniło."}},
         {"@type": "Question", "name": "Nie wiem jeszcze, czy chcę rozwodu. Czy mogę przyjść na poradę?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Pierwsza rozmowa często pomaga podjąć tę decyzję. Po spotkaniu dostajesz czas do namysłu."}},
-        {"@type": "Question", "name": "Czy reprezentuje Pani także mężczyzn?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Dużą część moich spraw rozwodowych prowadzę dla mężczyzn. Reprezentuję też kobiety, na tych samych zasadach."}},
-        {"@type": "Question", "name": "Czy pierwsze spotkanie może odbyć się online?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Spotykamy się w kancelarii w Poznaniu, online albo w miejscu, które Ci odpowiada."}},
+        {"@type": "Question", "name": "Czy reprezentuje Pani także mężczyzn?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Dużą część moich spraw rozwodowych prowadzę dla mężczyzn."}},
+        {"@type": "Question", "name": "Czy pierwsze spotkanie może odbyć się online?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Spotykamy się w kancelarii w Poznaniu albo online."}},
         {"@type": "Question", "name": "Czy przy rozwodzie można od razu podzielić majątek?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, sąd może podzielić majątek w wyroku rozwodowym, jeśli nie przedłuży to nadmiernie postępowania. Czasem korzystniej jest zrobić to w osobnej sprawie."}}
       ]
     }
@@ -180,8 +180,12 @@ section{padding:88px 0}
 .sit-list{list-style:none;display:grid;gap:0;border-top:1px solid var(--line)}
 .sit-list li{padding:16px 0 16px 28px;border-bottom:1px solid var(--line);position:relative;font-size:16px;color:var(--ink)}
 .sit-list li::before{content:"";position:absolute;left:2px;top:26px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.sit-call{display:inline-flex;align-items:center;gap:16px;margin-top:28px;text-decoration:none;padding:12px 26px 12px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;transition:border-color .18s}
+.sit-call:hover{border-color:var(--navy)}
+.sit-call img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none}
+.sit-call small{display:block;font-size:13px;color:var(--muted)}
+.sit-call b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--navy);line-height:1.2}
 .men-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;padding:32px 34px}
-.men-card h3{font-size:22px;font-weight:500;margin-bottom:12px}
 .men-card p{font-size:15px}
 @media (max-width:860px){.sit-grid{grid-template-columns:1fr;gap:32px}.men-card{padding:24px}}
 
@@ -322,7 +326,7 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="nav-right">
       <a class="nav-tel" href="tel:+48609546691">609 546 691</a>
-      <a class="btn btn-main" href="#kontakt">Chcę omówić sprawę</a>
+      <a class="btn btn-main" href="#kontakt">Chcę porozmawiać</a>
       <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -336,14 +340,14 @@ footer a:hover{text-decoration:underline}
       <h1>Rozwód w Poznaniu. Przeprowadzę Cię przez niego <em>spokojnie, rzeczowo i bez przeciągania sprawy.</em></h1>
       <p class="hero-sub">Pomagam zakończyć małżeństwo możliwie sprawnie i uporządkować przy tym alimenty, kontakty z dziećmi oraz majątek.</p>
       <div class="hero-cta">
-        <a class="btn btn-main" href="#kontakt">Chcę omówić swoją sprawę</a>
+        <a class="btn btn-main" href="#kontakt">Chcę porozmawiać o rozwodzie</a>
         <a class="btn btn-line" href="tel:+48609546691"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>609 546 691</a>
       </div>
       <div class="hero-line">
         <span><b>Od 2003 r.</b> adwokat</span> ·
         <span><b>Mediator</b></span> ·
         <span>Bezpośredni kontakt ze mną</span> ·
-        <span>Poznań, online lub u Ciebie</span>
+        <span>Poznań lub online</span>
       </div>
     </div>
     <div class="hero-photo">
@@ -361,7 +365,7 @@ footer a:hover{text-decoration:underline}
     <div class="sec-head">
       <span class="eyebrow">W czym pomagam</span>
       <h2>Z czym możesz się do mnie zgłosić</h2>
-      <p>Rozwód rzadko dotyczy tylko samego rozwodu. Na jednym spotkaniu omawiamy wszystko, co trzeba ustalić.</p>
+      <p>Rozwód to nie tylko zakończenie małżeństwa, ale też dzieci, alimenty i majątek. Na jednym spotkaniu omawiamy wszystko, co trzeba ustalić.</p>
     </div>
     <div class="scope-grid">
       <article class="scope-item">
@@ -402,7 +406,7 @@ footer a:hover{text-decoration:underline}
     <div class="navy-side">
       <h3>Mediator z uprawnieniami</h3>
       <p>Jeśli jest szansa na porozumienie, prowadzę rozmowy z drugą stroną albo jej pełnomocnikiem. Gdy porozumienia nie ma, rzeczowo bronię Twoich interesów w sądzie.</p>
-      <a class="btn btn-sand" href="#kontakt">Chcę omówić swoją sprawę</a>
+      <a class="btn btn-sand" href="#kontakt">Chcę porozmawiać o rozwodzie</a>
     </div>
   </div>
 </section>
@@ -421,12 +425,14 @@ footer a:hover{text-decoration:underline}
         <li>chcesz ustalić alimenty i kontakty z dziećmi, zanim sprawa trafi do sądu,</li>
         <li>chcesz od razu uporządkować sprawy majątkowe.</li>
       </ul>
+      <a class="sit-call" href="tel:+48609546691">
+        <img src="img/joanna-jedrzejak-portret.webp" alt="Adwokat Joanna Jędrzejak" width="128" height="128">
+        <span><small>Zadzwoń bezpośrednio do mnie</small><b>609 546 691</b></span>
+      </a>
     </div>
     <div class="men-card">
-      <span class="eyebrow">Reprezentuję kobiety i mężczyzn</span>
-      <h3>Duża część moich klientów w sprawach rozwodowych to mężczyźni</h3>
-      <p>Często to przedsiębiorcy i osoby, które dużo pracują albo wyjeżdżają w delegacje. Wiem, że oczekujesz konkretów: co przygotować, jakie są realne scenariusze w sprawie alimentów i kontaktów z dziećmi oraz żeby nie angażować Cię bez potrzeby.</p>
-      <p>Dokumenty możesz przesyłać mailem, a rozmowy w trakcie sprawy mogą odbywać się telefonicznie lub online. Tak samo rzeczowo i spokojnie prowadzę sprawy kobiet.</p>
+      <p>Moimi klientami często są przedsiębiorcy i osoby, które dużo pracują albo wyjeżdżają w delegacje. Wiem, że oczekujesz konkretów: co przygotować, jakie są realne scenariusze w sprawie alimentów i kontaktów z dziećmi oraz żeby nie angażować Cię bez potrzeby.</p>
+      <p>Dlatego dokumenty możesz przesyłać mailem, a rozmowy w trakcie sprawy mogą odbywać się telefonicznie lub online.</p>
     </div>
   </div>
 </section>
@@ -438,7 +444,7 @@ footer a:hover{text-decoration:underline}
       <h2>Od pierwszego telefonu do wyroku</h2>
       <ol class="steps">
         <li><span class="sn">01</span><div><b>Telefon albo formularz</b><p>Zadzwoń lub zostaw numer. Na zgłoszenia z formularza odpowiadam najpóźniej następnego dnia roboczego. Umawiamy termin pierwszej porady.</p></div></li>
-        <li><span class="sn">02</span><div><b>Pierwsza porada</b><p>W kancelarii, online albo w miejscu, które Ci odpowiada. Najpierw słucham. Nie ograniczam spotkania do sztywnej godziny: omawiamy rozwód, dzieci, alimenty i majątek.</p></div></li>
+        <li><span class="sn">02</span><div><b>Pierwsza porada</b><p>W kancelarii w Poznaniu lub online. Najpierw słucham. Nie ograniczam spotkania do sztywnej godziny: omawiamy rozwód, dzieci, alimenty i majątek.</p></div></li>
         <li><span class="sn">03</span><div><b>Czas na decyzję</b><p>Nie naciskam. Po spotkaniu masz czas, żeby zdecydować, czy chcesz rozwodu i w jakiej formie: pełne prowadzenie sprawy albo samo przygotowanie dokumentów.</p></div></li>
         <li><span class="sn">04</span><div><b>Prowadzenie sprawy</b><p>Przygotowuję pisma, rozmawiam z drugą stroną lub jej pełnomocnikiem, przygotowuję Cię do rozprawy i reprezentuję w sądzie. Pracuję bez aplikantów, więc przez całą sprawę kontaktujesz się bezpośrednio ze mną.</p></div></li>
       </ol>
@@ -460,12 +466,12 @@ footer a:hover{text-decoration:underline}
         <h2>Adwokat Joanna Jędrzejak</h2>
         <p>Od 2003 roku prowadzę własną kancelarię adwokacką w Poznaniu. Mam uprawnienia mediatora. Byłam zastępcą Rzecznika Dyscyplinarnego Wielkopolskiej Izby Adwokackiej oraz członkiem Komisji Etyki przy Naczelnej Radzie Adwokackiej.</p>
         <ul class="about-points">
-          <li>Nie podnoszę głosu na sali sądowej. Przekonuję faktami i rzeczowymi argumentami.</li>
+          <li>Staram się uspokoić i dać moim klientom poczucie bezpieczeństwa, a na sali sądowej przekonuję faktami i rzeczowymi argumentami.</li>
           <li>Słucham, a nie narzucam. Decyzje podejmujesz Ty, a ja mówię wprost, co z nich wynika.</li>
-          <li>Przez całą sprawę masz bezpośredni kontakt ze mną. Gdy jestem na rozprawie, oddzwaniam.</li>
-          <li>Spotykam się w kancelarii przy ul. Dąbrowskiego, online albo u klienta.</li>
+          <li>Przez całą sprawę masz bezpośredni kontakt ze mną.</li>
+          <li>Spotykam się w kancelarii przy ul. Dąbrowskiego w Poznaniu, online albo u klienta.</li>
         </ul>
-        <a class="btn btn-main" href="#kontakt">Chcę omówić swoją sprawę</a>
+        <a class="btn btn-main" href="#kontakt">Chcę porozmawiać o rozwodzie</a>
       </div>
     </div>
 
@@ -473,7 +479,7 @@ footer a:hover{text-decoration:underline}
       <div class="stat"><b>Od 2003</b><span>prowadzę kancelarię adwokacką</span></div>
       <div class="stat"><b>Mediator</b><span>uprawnienia do prowadzenia mediacji</span></div>
       <div class="stat"><b>1 dzień</b><span>roboczy na odpowiedź na zgłoszenie</span></div>
-      <div class="stat"><b>Poznań</b><span>kancelaria przy ul. Dąbrowskiego, online lub u Ciebie</span></div>
+      <div class="stat"><b>Poznań</b><span>kancelaria przy ul. Dąbrowskiego lub online</span></div>
     </div>
   </div>
 </section>
@@ -494,16 +500,12 @@ footer a:hover{text-decoration:underline}
           <li>Majątek: co, kiedy i jak podzielić.</li>
           <li>Jakie dokumenty przygotować.</li>
         </ul>
-        <div class="fee-note">
-          <b>Koszt</b>
-          Pierwsza porada jest płatna, a jej koszt może zostać zaliczony na poczet wynagrodzenia za prowadzenie sprawy. Wynagrodzenie ustalam indywidualnie po spotkaniu.
-        </div>
       </div>
 
       <div class="cons-card">
         <div class="cons-kicker">Umów termin</div>
         <h3>Pierwsza porada w kancelarii lub online</h3>
-        <p>Zadzwoń, a ustalimy dogodny termin. Spotkanie może odbyć się w Poznaniu, online albo w miejscu, które Ci odpowiada.</p>
+        <p>Zadzwoń, a ustalimy dogodny termin. Spotkanie może odbyć się w kancelarii w Poznaniu lub online.</p>
         <a class="btn btn-main" href="tel:+48609546691">Dzwonię: 609 546 691</a>
         <div class="cons-alt">
           Wolisz, żebym to ja oddzwoniła?<br>
@@ -519,12 +521,12 @@ footer a:hover{text-decoration:underline}
     <span class="eyebrow">Pytania i odpowiedzi</span>
     <h2>Najczęstsze pytania o rozwód</h2>
     <div class="faq-list">
-      <details class="faq"><summary>Ile kosztuje prowadzenie sprawy rozwodowej?</summary><div class="ans">Pierwsza porada jest płatna, a jej koszt może zostać zaliczony na poczet wynagrodzenia za prowadzenie sprawy. Wynagrodzenie ustalam indywidualnie po pierwszym spotkaniu. Zależy ono m.in. od tego, czy rozwód jest za porozumieniem, czy sporny, i czy obejmuje też podział majątku. Do tego dochodzi opłata sądowa od pozwu.</div></details>
+      <details class="faq"><summary>Ile kosztuje prowadzenie sprawy rozwodowej?</summary><div class="ans">Wynagrodzenie ustalam indywidualnie po pierwszym spotkaniu. Zależy ono m.in. od tego, czy rozwód jest za porozumieniem, czy sporny, i czy obejmuje też podział majątku. Do tego dochodzi opłata sądowa od pozwu.</div></details>
       <details class="faq"><summary>Jak wygląda prowadzenie sprawy rozwodowej od początku do końca?</summary><div class="ans">Zaczynamy od pierwszej porady, na której omawiamy rozwód, dzieci, alimenty i majątek. Potem przygotowuję pozew albo odpowiedź na pozew, rozmawiam z drugą stroną lub jej pełnomocnikiem, przygotowuję Cię do rozprawy i reprezentuję w sądzie do prawomocnego wyroku. Przez cały czas kontaktujesz się bezpośrednio ze mną.</div></details>
       <details class="faq"><summary>Czy warto żądać orzekania o winie?</summary><div class="ans">Orzeczenie o winie nie decyduje o podziale majątku, kontaktach z dziećmi ani alimentach na dzieci, a zwykle wydłuża sprawę. Na pierwszej poradzie omawiamy, co w Twojej sytuacji realnie by zmieniło, i dopiero wtedy decydujesz.</div></details>
       <details class="faq"><summary>Nie wiem jeszcze, czy chcę rozwodu. Czy mogę przyjść na poradę?</summary><div class="ans">Tak. Pierwsza rozmowa często pomaga podjąć tę decyzję. Po spotkaniu dostajesz czas do namysłu i sam decydujesz, czy i kiedy chcesz działać.</div></details>
-      <details class="faq"><summary>Czy reprezentuje Pani także mężczyzn?</summary><div class="ans">Tak. Dużą część moich spraw rozwodowych prowadzę dla mężczyzn. Reprezentuję też kobiety, na tych samych zasadach: spokojnie i na faktach.</div></details>
-      <details class="faq"><summary>Czy pierwsze spotkanie może odbyć się online?</summary><div class="ans">Tak. Spotykamy się w kancelarii w Poznaniu, online albo w miejscu, które Ci odpowiada. W trakcie sprawy wiele spraw załatwiamy też telefonicznie i mailowo.</div></details>
+      <details class="faq"><summary>Czy reprezentuje Pani także mężczyzn?</summary><div class="ans">Tak. Dużą część moich spraw rozwodowych prowadzę dla mężczyzn.</div></details>
+      <details class="faq"><summary>Czy pierwsze spotkanie może odbyć się online?</summary><div class="ans">Tak. Spotykamy się w kancelarii w Poznaniu albo online. W trakcie sprawy wiele spraw załatwiamy też telefonicznie i mailowo.</div></details>
       <details class="faq"><summary>Czy przy rozwodzie można od razu podzielić majątek?</summary><div class="ans">Tak, sąd może podzielić majątek w wyroku rozwodowym, jeśli nie przedłuży to nadmiernie postępowania. Czasem korzystniej jest zrobić to w osobnej sprawie. Omawiamy to na pierwszej poradzie.</div></details>
     </div>
   </div>
@@ -539,7 +541,7 @@ footer a:hover{text-decoration:underline}
       <ul class="contact-why">
         <li>Bezpośredni kontakt z adwokatem, bez pośredników.</li>
         <li>Odpowiedź na zgłoszenie najpóźniej następnego dnia roboczego.</li>
-        <li>Spotkanie w Poznaniu, online albo u Ciebie.</li>
+        <li>Spotkanie w Poznaniu lub online.</li>
         <li>Mediator: najpierw szukam porozumienia, gdy to możliwe.</li>
       </ul>
       <div class="contact-person">
@@ -581,7 +583,7 @@ footer a:hover{text-decoration:underline}
             <input type="checkbox" name="zgoda" value="tak" required>
             <span>Zgadzam się na kontakt w sprawie mojego zapytania. Administratorem danych jest Kancelaria Adwokacka Adwokat Joanna Jędrzejak, szczegóły w <a href="polityka-prywatnosci/" target="_blank">polityce prywatności</a>.</span>
           </label>
-          <button class="btn btn-main" type="submit">Chcę omówić swoją sprawę</button>
+          <button class="btn btn-main" type="submit">Chcę porozmawiać o rozwodzie</button>
         </form>
       </div>
       <div class="form-ok" role="status">
@@ -611,7 +613,7 @@ footer a:hover{text-decoration:underline}
 
 <div class="sticky" aria-label="Szybki kontakt">
   <a class="btn btn-line" href="tel:+48609546691">609 546 691</a>
-  <a class="btn btn-main" href="#kontakt">Chcę omówić sprawę</a>
+  <a class="btn btn-main" href="#kontakt">Chcę porozmawiać</a>
 </div>
 
 <div class="cookie" id="cookie" role="dialog" aria-label="Zgoda na pliki cookies">
