@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Obrona w sprawach karnych skarbowych i gospodarczych | LITIGATO</title>
 <meta name="description" content="Obrona w sprawach karnych skarbowych i gospodarczych: zatrzymanie i areszt, wezwanie i zarzuty, zabezpieczenie majątku, sąd. Radcowie prawni i obrońcy LITIGATO, cała Polska, w sprawach pilnych 24/7.">
-<!-- v2 31.12.2026, wersja robocza do akceptu Litigato. Przed startem: GTM_ID (+ noscript), W3F_KEY, usunąć noindex, pasek .draft-bar i znacznik mark.todo. -->
+<!-- v3 31.12.2026, wersja robocza do akceptu Litigato. Przed startem: GTM_ID (+ noscript), W3F_KEY, usunąć noindex, pasek .draft-bar i znacznik mark.todo. -->
 
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -237,15 +237,37 @@ footer a:hover{text-decoration:underline}
 @media (max-width:760px){.sticky{display:flex}body{padding-bottom:68px}}
 
 /* Cookies */
-.cookie{display:none;position:fixed;left:0;right:0;bottom:0;z-index:65;background:#fff;border-top:1px solid var(--navy);padding:10px 22px;box-shadow:0 -8px 24px rgba(19,49,83,.12)}
-.cookie.on{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 18px}
-.cookie p{font-size:12px;color:var(--ink);margin:0;max-width:680px;line-height:1.4}
-.cookie-btns{display:flex;gap:8px;flex:0 0 auto}
-.cookie-btns .btn{min-height:34px;padding:6px 14px;font-size:13px;flex:1 1 auto}
+.cookie{display:none;position:fixed;right:20px;bottom:20px;z-index:65;width:min(440px,calc(100% - 40px));background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:8px;padding:18px 20px;box-shadow:0 18px 46px rgba(19,49,83,.22)}
+.cookie.on{display:grid;gap:12px}
+.cookie-head{font-size:15px;font-weight:600;color:var(--navy);line-height:1.3}
+.cookie p{font-size:13px;color:var(--ink);margin:0;line-height:1.5}
+.cookie-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cookie-btns .btn{min-height:42px;padding:8px 14px;font-size:14px;width:100%}
 @media (max-width:760px){
-  .cookie{padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px))}
-  .cookie-btns{width:100%}
-  .cookie-btns .btn{flex:1;min-height:36px}
+  .cookie{left:0;right:0;bottom:0;width:100%;border-radius:10px 10px 0 0;border-left:0;border-right:0;border-bottom:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 -12px 32px rgba(19,49,83,.2)}
+  .cookie.on{gap:10px}
+  .cookie-head{font-size:14px}
+  .cookie p{font-size:12.5px;line-height:1.42}
+  .cookie-btns .btn{min-height:40px;font-size:13.5px}
+}
+
+/* KKS: pas CTA w środku strony */
+.mid-cta{background:var(--navy);color:#d9e1ea;padding:54px 0}
+.mid-cta-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:36px;align-items:center}
+.mid-cta .eyebrow{color:var(--sand)}
+.mid-cta h2{color:#fff;font-size:clamp(24px,2.7vw,32px);margin-bottom:12px}
+.mid-cta p{color:#d3dce7;font-size:15.5px;max-width:58ch}
+.mid-cta-actions{display:grid;gap:10px}
+.mid-cta-actions .btn{width:100%}
+.mid-cta-actions .btn-line{color:#fff;border-color:rgba(255,255,255,.42)}
+.mid-cta-actions .btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.mid-cta-alt{font-size:13px;color:#cbd5e1;text-align:center}
+.mid-cta-alt a{color:#fff;font-weight:600;text-decoration:none}
+.mid-cta-alt a:hover{text-decoration:underline}
+.mid-cta :focus-visible{outline-color:#fff}
+@media (max-width:860px){
+  .mid-cta{padding:42px 0}
+  .mid-cta-in{grid-template-columns:1fr;gap:22px}
 }
 
 .hero-urgent{font-size:15px;font-weight:600;color:var(--accent);margin:-14px 0 26px}
@@ -362,8 +384,8 @@ footer a:hover{text-decoration:underline}
     <div class="menu" id="menu">
       <a href="#sytuacje">Jak pomagamy</a>
       <a href="#sprawy">Przykłady spraw</a>
-      <a href="#zespol">Obrońcy</a>
-      <a href="#koszt">Koszt</a>
+      <a href="#zespol">Zespół</a>
+      <a href="#wspolpraca">Jak działamy</a>
     </div>
     <div class="nav-right">
       <a class="nav-tel" href="tel:+48883709268" data-tel="nav">883 709 268</a>
@@ -409,8 +431,8 @@ footer a:hover{text-decoration:underline}
     <div>
       <span class="eyebrow">Pilna pomoc 24/7</span>
       <h2>Zatrzymanie, przeszukanie albo wniosek o areszt? Zadzwoń o każdej porze.</h2>
-      <p>Dzwonić może też ktoś z rodziny lub z firmy. Przyjeżdżamy w całej Polsce, a koszt podajemy przed wyjazdem.</p>
-      <p class="urgent-prep"><b>Przygotuj, jeśli wiesz:</b> imię i nazwisko zatrzymanej osoby, kto ją zatrzymał i gdzie teraz przebywa. Jeśli nie wiesz, po prostu zadzwoń.</p>
+      <p>Dzwonić może też ktoś z rodziny lub z firmy. Dojedziemy w całej Polsce, a koszt podajemy przed wyjazdem.</p>
+      <p class="urgent-prep"><b>Przygotuj, jeśli posiadasz te informacje:</b> imię i nazwisko zatrzymanej osoby, kto ją zatrzymał i gdzie teraz przebywa. Jeśli ich nie masz, po prostu zadzwoń.</p>
     </div>
     <div>
       <div class="lawyers">
@@ -504,6 +526,21 @@ footer a:hover{text-decoration:underline}
           <li>czynności prowadzone przez Policję, CBŚP, CBA i ABW.</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="mid-cta" aria-label="Pilny kontakt z obrońcą">
+  <div class="wrap mid-cta-in">
+    <div>
+      <span class="eyebrow">Liczy się czas</span>
+      <h2>Im szybciej porozmawiasz z obrońcą, tym więcej możesz jeszcze zabezpieczyć</h2>
+      <p>Pierwsze godziny, wyjaśnienia i decyzje po wezwaniu lub zatrzymaniu często przesądzają o dalszym przebiegu sprawy. Zanim złożysz wyjaśnienia albo odpowiesz na pismo, porozmawiaj z radcą prawnym - pierwsza rozmowa jest bezpłatna.</p>
+    </div>
+    <div class="mid-cta-actions">
+      <a class="btn btn-main" href="tel:+48883709268" data-tel="mid_cta_julia">Zadzwoń 24/7: 883 709 268</a>
+      <a class="btn btn-line" href="#formularz">Opisz sprawę lub wyślij pismo</a>
+      <div class="mid-cta-alt">Drugi numer 24/7 (r.pr. Wojciech Pławiak): <a href="tel:+48609241737" data-tel="mid_cta_wojciech">609 241 737</a></div>
     </div>
   </div>
 </section>
@@ -614,11 +651,11 @@ footer a:hover{text-decoration:underline}
   </div>
 </section>
 
-<section id="koszt">
+<section id="wspolpraca">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Koszt</span>
-      <h2>Co jest bezpłatne, a za co płacisz</h2>
+      <span class="eyebrow">Jak działamy</span>
+      <h2>Jak wygląda współpraca</h2>
     </div>
     <div class="fees">
       <div class="fee fee-free">
@@ -668,8 +705,8 @@ footer a:hover{text-decoration:underline}
       <h2>Zanim złożysz wyjaśnienia, porozmawiaj z obrońcą</h2>
       <p class="lead">Prześlij jedno pismo do bezpłatnej analizy. W sprawie pilnej nie czekaj na odpowiedź, tylko zadzwoń.</p>
       <div class="contact-calls">
-        <a href="tel:+48883709268" data-tel="kontakt_julia"><img src="img/julia-karcz-portret.webp" alt="" width="160" height="160" loading="lazy"><span>Julia Karcz<b>883 709 268</b></span></a>
-        <a href="tel:+48609241737" data-tel="kontakt_wojciech"><img src="img/wojciech-plawiak-portret.webp" alt="" width="240" height="240" loading="lazy"><span>Wojciech Pławiak<b>609 241 737</b></span></a>
+        <a href="tel:+48883709268" data-tel="kontakt_julia"><img src="img/julia-karcz-portret.webp" alt="" width="160" height="160" loading="lazy"><span>r.pr. Julia Karcz<b>883 709 268</b></span></a>
+        <a href="tel:+48609241737" data-tel="kontakt_wojciech"><img src="img/wojciech-plawiak-portret.webp" alt="" width="240" height="240" loading="lazy"><span>r.pr. Wojciech Pławiak<b>609 241 737</b></span></a>
       </div>
       <ul class="contact-why">
         <li>Odbieramy 24/7 w sprawach pilnych: zatrzymanie, przeszukanie, areszt.</li>
@@ -754,7 +791,8 @@ footer a:hover{text-decoration:underline}
 </div>
 
 <div class="cookie" id="cookie" role="dialog" aria-label="Zgoda na pliki cookies">
-  <p>Używamy plików cookies (Google Ads, Microsoft Clarity) wyłącznie za Twoją zgodą, żeby mierzyć działanie strony. <a href="polityka-prywatnosci/">Polityka prywatności</a></p>
+  <div class="cookie-head">Pliki cookies</div>
+  <p>Używamy plików cookies (Google Ads, Microsoft Clarity) wyłącznie za Twoją zgodą, żeby mierzyć działanie strony i ulepszać jej treści. <a href="polityka-prywatnosci/">Polityka prywatności</a></p>
   <div class="cookie-btns">
     <button class="btn btn-line" type="button" data-consent="denied">Odrzucam</button>
     <button class="btn btn-main" type="button" data-consent="granted">Akceptuję</button>
